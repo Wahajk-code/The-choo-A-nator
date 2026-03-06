@@ -48,6 +48,9 @@ export default function Home() {
 
   useEffect(() => {
     if (appState === "SUCCESS") {
+      const audio = new Audio("/twinkle.mpeg");
+      audio.play().catch((e) => console.error("Audio playback failed:", e));
+
       // Pastel confetti explosion
       const end = Date.now() + 2 * 1000;
       const colors = ["#ffc0cb", "#e6e6fa", "#ffdab9", "#e0ffff", "#ff85a2"];
